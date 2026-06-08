@@ -1,0 +1,172 @@
+[
+  {
+    "image_name": "image 1.jpg",
+    "image_path": "images\\image 1.jpg",
+    "status": "success",
+    "predicted_label": "dog",
+    "confidence": 99.87,
+    "raw_results": [
+      {
+        "label": "dog",
+        "score": 0.9986592531204224
+      },
+      {
+        "label": "cat",
+        "score": 0.0013407787773758173
+      }
+    ]
+  },
+  {
+    "image_name": "image 2.jpg",
+    "image_path": "images\\image 2.jpg",
+    "status": "success",
+    "predicted_label": "dog",
+    "confidence": 99.86,
+    "raw_results": [
+      {
+        "label": "dog",
+        "score": 0.9985733032226562
+      },
+      {
+        "label": "cat",
+        "score": 0.0014267396181821823
+      }
+    ]
+  },
+  {
+    "image_name": "image 3.jpg",
+    "image_path": "images\\image 3.jpg",
+    "status": "success",
+    "predicted_label": "dog",
+    "confidence": 99.86,
+    "raw_results": [
+      {
+        "label": "dog",
+        "score": 0.9986497759819031
+      },
+      {
+        "label": "cat",
+        "score": 0.0013502396177500486
+      }
+    ]
+  },
+  {
+    "image_name": "image 4.jpg",
+    "image_path": "images\\image 4.jpg",
+    "status": "success",
+    "predicted_label": "dog",
+    "confidence": 99.86,
+    "raw_results": [
+      {
+        "label": "dog",
+        "score": 0.9986345171928406
+      },
+      {
+        "label": "cat",
+        "score": 0.0013654095819219947
+      }
+    ]
+  },
+  {
+    "image_name": "image 5.jpg",
+    "image_path": "images\\image 5.jpg",
+    "status": "success",
+    "predicted_label": "cat",
+    "confidence": 99.88,
+    "raw_results": [
+      {
+        "label": "cat",
+        "score": 0.9988356232643127
+      },
+      {
+        "label": "dog",
+        "score": 0.0011644342448562384
+      }
+    ]
+  },
+  {
+    "image_name": "image 6.jpg",
+    "image_path": "images\\image 6.jpg",
+    "status": "success",
+    "predicted_label": "cat",
+    "confidence": 99.88,
+    "raw_results": [
+      {
+        "label": "cat",
+        "score": 0.9988089799880981
+      },
+      {
+        "label": "dog",
+        "score": 0.0011910434113815427
+      }
+    ]
+  },
+  {
+    "image_name": "image 7.jpg",
+    "image_path": "images\\image 7.jpg",
+    "status": "success",
+    "predicted_label": "cat",
+    "confidence": 99.88,
+    "raw_results": [
+      {
+        "label": "cat",
+        "score": 0.9988117218017578
+      },
+      {
+        "label": "dog",
+        "score": 0.0011882501421496272
+      }
+    ]
+  },
+  {
+    "image_name": "image 8.jpg",
+    "image_path": "images\\image 8.jpg",
+    "status": "success",
+    "predicted_label": "cat",
+    "confidence": 99.89,
+    "raw_results": [
+      {
+        "label": "cat",
+        "score": 0.9988671541213989
+      },
+      {
+        "label": "dog",
+        "score": 0.0011328565888106823
+      }
+    ]
+  },
+  {
+    "image_name": "image 9.jpg",
+    "image_path": "images\\image 9.jpg",
+    "status": "success",
+    "predicted_label": "dog",
+    "confidence": 99.7,
+    "raw_results": [
+      {
+        "label": "dog",
+        "score": 0.9969820380210876
+      },
+      {
+        "label": "cat",
+        "score": 0.0030179249588400126
+      }
+    ]
+  },
+  {
+    "image_name": "image 10.jpg",
+    "image_path": "images\\image 10.jpg",
+    "status": "success",
+    "predicted_label": "cat",
+    "confidence": 99.88,
+    "raw_results": [
+      {
+        "label": "cat",
+        "score": 0.9988037347793579
+      },
+      {
+        "label": "dog",
+        "score": 0.0011962782591581345
+      }
+    ]
+  }
+]
